@@ -1,4 +1,4 @@
-FROM php:8.3-fpm
+FROM php:8.4-fpm
 
 # System dependencies
 RUN apt-get update && apt-get install -y \
@@ -22,7 +22,3 @@ RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
     && apt-get install -y nodejs && apt-get clean
 
 WORKDIR /var/www/html
-
-# Run as www-data
-RUN chown -R www-data:www-data /var/www/html
-USER www-data

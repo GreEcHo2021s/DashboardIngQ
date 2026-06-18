@@ -4,11 +4,15 @@
 /public/hot
 /public/storage
 /storage/*.key
-/storage/app/
-/storage/logs/
-/storage/framework/cache/
-/storage/framework/sessions/
-/storage/framework/views/
+/storage/app/*
+!/storage/app/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
 .env
 .env.backup
 .env.production
@@ -18,9 +22,15 @@ Homestead.yaml
 auth.json
 npm-debug.log
 yarn-error.log
+package-lock.json
 
 # Vite
 /public/build/
+/public/fonts-manifest.dev.json
+/public/hot
+
+# Migrations duplicadas
+/database/migrations/Migrate/
 
 # Docker
 docker-compose.override.yml

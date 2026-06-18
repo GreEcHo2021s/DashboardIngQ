@@ -8,7 +8,6 @@ services:
     restart: unless-stopped
     volumes:
       - .:/var/www/html
-      - /var/www/html/vendor   # anonymous volume so host vendor doesn't shadow container's
     environment:
       - APP_ENV=${APP_ENV:-local}
     depends_on:

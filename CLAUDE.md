@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Stack
 
-Laravel 11 · Inertia.js v2 · React 18 · TypeScript · Vite · Tailwind CSS · PHP 8.3
+Laravel 11 · Inertia.js v2 · React 18 · TypeScript · Vite · Tailwind CSS · PHP 8.4
 
 ## Commands
 
