@@ -1,49 +1,51 @@
 #!/usr/bin/env bash
 set -e
 
-echo "==> Scaffolding Laravel project into temp dir..."
-TMPDIR=$(mktemp -d)
-docker run --rm \
-  -v "$TMPDIR:/app" \
-  -w /app \
-  composer:2 \
-  create-project laravel/laravel . --prefer-dist --no-interaction
+# Si composer.json ya existe, Laravel está en el repo — solo instalamos dependencias.
+# Si no existe, scaffoldeamos desde cero (primer uso sin clonar).
+if [ -f "composer.json" ]; then
+  echo "==> Laravel detectado en el repo. Instalando dependencias..."
+  docker compose run --rm --no-deps app composer install --no-interaction
+else
+  echo "==> Scaffolding Laravel desde cero..."
+  TMPDIR=$(mktemp -d)
+  docker run --rm \
+    -v "$TMPDIR:/app" \
+    -w /app \
+    composer:2 \
+    create-project laravel/laravel . --prefer-dist --no-interaction
 
-echo "==> Merging Laravel files (keeping existing docker/CLAUDE.md/.gitignore)..."
-# Move everything except files we already have
-shopt -s dotglob
-for item in "$TMPDIR"/*; do
-  name=$(basename "$item")
-  # Skip files we want to keep from the repo
-  [[ "$name" == ".gitignore" ]] && continue
-  [[ "$name" == ".env.example" ]] && continue
-  mv "$item" "$(pwd)/"
-done
-rm -rf "$TMPDIR"
+  shopt -s dotglob
+  for item in "$TMPDIR"/*; do
+    name=$(basename "$item")
+    [[ "$name" == ".gitignore" ]]  && continue
+    [[ "$name" == ".env.example" ]] && continue
+    mv "$item" "$(pwd)/"
+  done
+  rm -rf "$TMPDIR"
 
-echo "==> Copying .env..."
-cp .env.example .env
+  echo "==> Instalando Inertia + paquetes JS..."
+  docker compose run --rm --no-deps app composer require inertiajs/inertia-laravel --no-interaction
+fi
 
-echo "==> Building PHP image..."
-docker compose build app
-
-echo "==> Generating APP_KEY..."
-docker compose run --rm app php artisan key:generate
-
-echo "==> Installing Inertia + React..."
-docker compose run --rm app composer require inertiajs/inertia-laravel
-
+echo "==> Instalando dependencias JS..."
 docker compose run --rm --no-deps \
-  -e HOME=/tmp \
+  -v "$(pwd):/var/www/html" \
+  -w /var/www/html \
   node:22-alpine \
-  sh -c "cd /var/www/html && npm install @inertiajs/react react react-dom"
+  sh -c "npm install"
 
-echo "==> Starting services..."
+echo "==> Copiando .env y generando clave..."
+[ -f .env ] || cp .env.example .env
+docker compose build app
+docker compose run --rm --no-deps app php artisan key:generate
+
+echo "==> Levantando servicios..."
 docker compose up -d
 
-echo "==> Running migrations..."
-docker compose exec app php artisan migrate
+echo "==> Esperando base de datos..."
+docker compose exec app php artisan migrate:fresh --seed
 
 echo ""
-echo "Done! App running at http://localhost:8000"
-echo "Vite dev server: docker compose --profile dev up vite"
+echo "Listo! App en http://localhost:8000"
+echo "Para Vite: docker compose --profile dev up vite -d"
