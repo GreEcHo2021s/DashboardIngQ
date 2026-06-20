@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "fuente": "CAEM - Cámara Argentina de Empresas Mineras",
+    "url": "https://caem.com.ar/caem/asociados/",
+    "total_declarado": 184,
+    "desglose": {"Proveedores": 119, "Mineras": 49, "Camaras_provinciales": 16},
+    "nota": "Muestra = página 1 del listado (25) + 2 fichas de detalle enriquecidas. El scraper completo (scraper_caem.py) recorre las 8 páginas y cada ficha."
+  },
+  "asociados": [
+    {"nombre": "2 Inflow", "url": "https://caem.com.ar/asociados_caem/2-inflow/"},
+    {"nombre": "Cummins", "url": "https://caem.com.ar/asociados_caem/4646/"},
+    {"nombre": "Abb S.A.", "url": "https://caem.com.ar/asociados_caem/abb-s-a/",
+     "tipo": "Proveedores"},
+    {"nombre": "Abeledo Gottheil", "url": "https://caem.com.ar/asociados_caem/abeledo-gottheil-2/"},
+    {"nombre": "Abraplata Argentina S.A. (Abrasilver Resources Corp.)", "url": "https://caem.com.ar/asociados_caem/abraplata-argentina-s-a-abrasilver-resources-corp/",
+     "tipo": "Mineras", "minerales": ["Minería de plata"]},
+    {"nombre": "ADCAP Securities Argentina S.A.", "url": "https://caem.com.ar/asociados_caem/adcap-securities-argentina-s-a/"},
+    {"nombre": "Albemarle Argentina S.R.L.", "url": "https://caem.com.ar/asociados_caem/albermarle-argentina-s-r-l/",
+     "tipo": "Mineras", "minerales": ["Minería de litio"],
+     "descripcion": "Filial argentina de Albemarle Corporation, empresa global de productos químicos especializados y uno de los mayores productores de litio del mundo. Opera en minería y metales, suministrando litio extraído de salmueras."},
+    {"nombre": "Allende & Brea S.C.", "url": "https://caem.com.ar/asociados_caem/allende-brea-s-c/"},
+    {"nombre": "American Jet S.A.", "url": "https://caem.com.ar/asociados_caem/american-jet-s-a/"},
+    {"nombre": "AMROP", "url": "https://caem.com.ar/asociados_caem/amrop/"},
+    {"nombre": "Andemira S.A.", "url": "https://caem.com.ar/asociados_caem/andemira-s-a/"},
+    {"nombre": "Andes Corporacion Minera SA – Proyecto Los Azules", "url": "https://caem.com.ar/asociados_caem/andes-corporacion-minera-sa-proyecto-los-azules/",
+     "tipo": "Mineras", "minerales": ["Minería de cobre"]},
+    {"nombre": "Argentina Fortescue S.A.U.", "url": "https://caem.com.ar/asociados_caem/argentina-fortescue-s-a-u/"},
+    {"nombre": "Ausenco", "url": "https://caem.com.ar/asociados_caem/ausenco/"},
+    {"nombre": "Austral Gold Argentina S.A.", "url": "https://caem.com.ar/asociados_caem/austral-gold-argentina-s-a/"},
+    {"nombre": "Baires Logistic", "url": "https://caem.com.ar/asociados_caem/baires-logistic/"},
+    {"nombre": "Baker Mackenzie S.A.", "url": "https://caem.com.ar/asociados_caem/baker-mackenzie-s-a/"},
+    {"nombre": "Balanz", "url": "https://caem.com.ar/asociados_caem/balanz/"},
+    {"nombre": "Banco Comafi", "url": "https://caem.com.ar/asociados_caem/banco-comafi/", "tipo": "Proveedores"},
+    {"nombre": "Banco de San Juan", "url": "https://caem.com.ar/asociados_caem/banco-de-san-juan/"},
+    {"nombre": "Banco Francés", "url": "https://caem.com.ar/asociados_caem/banco-frances/"},
+    {"nombre": "Banco Macro", "url": "https://caem.com.ar/asociados_caem/banco-macro/"},
+    {"nombre": "Banco Mariva", "url": "https://caem.com.ar/asociados_caem/banco-mariva/"},
+    {"nombre": "Banco Santander", "url": "https://caem.com.ar/asociados_caem/banco-santander/"}
+  ]
+}
