@@ -1,0 +1,5 @@
+staging.db
+.cache/
+salida/
+__pycache__/
+*.pyc
