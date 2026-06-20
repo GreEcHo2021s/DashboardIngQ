@@ -77,7 +77,16 @@ def _ai_call(prompt, modelo, timeout):
 AGREGADORES = ("volza.com", "dnb.com", "rocketreach.co", "facebook.com",
                "instagram.com", "wikipedia.org", "guiaempresas", "cylex",
                "opencorporates", "zoominfo", "apollo.io", "europages",
-               "mercadolibre", "twitter.com", "x.com", "youtube.com")
+               "mercadolibre", "twitter.com", "x.com", "youtube.com",
+               # directorios / agregadores argentinos
+               "linkedin.com", "cuitonline.com", "firmania.com.ar", "dateas.com",
+               "bnamericas.com", "todosnegocios.com", "infobel.com", "indicadores.ar",
+               "exportargentina.org", "tradeatlas.com", "efindle.com",
+               "lapoliticaonline.com", "runrunenergetico.com", "guiasenior.com",
+               "52wmb.com", "w20argentina.com", "patagonianexo.com.ar",
+               # sitios gubernamentales (no son web de empresa)
+               "boletinoficial.gob.ar", "argentina.gob.ar", "gob.ar",
+               "abogados.com.ar")
 RX_EMAIL = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 
 def host_de(url):

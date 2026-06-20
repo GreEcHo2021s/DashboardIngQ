@@ -1,0 +1,705 @@
+{
+  "_meta": {
+    "fuente": "IAPG",
+    "url": "https://iapg.org.ar/empresas-socias/",
+    "total": 174
+  },
+  "asociados": [
+    {
+      "nombre": "360 S.A",
+      "web": "https://360energy.solar"
+    },
+    {
+      "nombre": "ABB S.A.U",
+      "web": "https://new.abb.com"
+    },
+    {
+      "nombre": "ACCENTURE S.R.L.",
+      "web": null
+    },
+    {
+      "nombre": "AESA ASEO Y ECOLOGÍA S.A",
+      "web": "https://aesa.com.ar"
+    },
+    {
+      "nombre": "A-EVANGELISTA S.A - AESA",
+      "web": null
+    },
+    {
+      "nombre": "AGGREKO ARGENTINA S.R.L",
+      "web": "https://aggreko.com"
+    },
+    {
+      "nombre": "A. MARSHALL MOFFAT S.A",
+      "web": "https://marshallmoffat.com"
+    },
+    {
+      "nombre": "ANDREANI LOGÍSTICA S.A",
+      "web": null
+    },
+    {
+      "nombre": "APEX METALURGICA S.A",
+      "web": null
+    },
+    {
+      "nombre": "ARKEMA ARGENTINA S.A.U",
+      "web": "https://arkema.com"
+    },
+    {
+      "nombre": "ARO S.A",
+      "web": "https://arowebsite.com"
+    },
+    {
+      "nombre": "AXION ENERGY ARGENTINA S.A.",
+      "web": "https://axionenergy.com"
+    },
+    {
+      "nombre": "BAHISA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "BAKER HUGHES ARGENTINA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "BENTIA ENERGY S.A",
+      "web": "https://bentiaenergy.com"
+    },
+    {
+      "nombre": "BRUNO SCHILLIG S.A",
+      "web": null
+    },
+    {
+      "nombre": "BTU S.A",
+      "web": "https://btu-sa.com"
+    },
+    {
+      "nombre": "CAMARA PATAGONICA DE SERVICIOS PETROLEROS - CAPESPE",
+      "web": "https://capespe.org.ar"
+    },
+    {
+      "nombre": "CAMERON ARGENTINA S.A.I.C",
+      "web": null
+    },
+    {
+      "nombre": "CAMUZZI GAS PAMPEANA S.A",
+      "web": "https://camuzzigas.com"
+    },
+    {
+      "nombre": "CESVI ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "CETEC  SUDAMERICANA S.A",
+      "web": "https://cetecsudamericana.com.ar"
+    },
+    {
+      "nombre": "CHAMPIONX ARGENTINA S.R.L (NALCO ARG)",
+      "web": "https://cipce.org.ar"
+    },
+    {
+      "nombre": "CHEVRON ARGENTINA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "COLHUE HUAPI S.A",
+      "web": null
+    },
+    {
+      "nombre": "COMPAÑÍA GENERAL DE COMBUSTIBLES S.A - CGC",
+      "web": "https://cgc.energy"
+    },
+    {
+      "nombre": "COMPAÑÍA MEGA S.A",
+      "web": null
+    },
+    {
+      "nombre": "COMPAÑIAS ASOCIADAS PETROLERAS S.A - CAPSA",
+      "web": "https://idbinvest.org"
+    },
+    {
+      "nombre": "CONTROL PARA LA INDUSTRIA S.A",
+      "web": "https://cpi.com.ar"
+    },
+    {
+      "nombre": "CROWN POINT ENERGIA S.A",
+      "web": "https://crownpointenergy.com"
+    },
+    {
+      "nombre": "CUPERTINO AERIAL INTELLIGENCE S.R.L",
+      "web": "https://cupertino.ai"
+    },
+    {
+      "nombre": "CV CONTROL S.A",
+      "web": "https://cvcontrol.com.ar"
+    },
+    {
+      "nombre": "DASTEC S.R.L",
+      "web": "https://dastecsrl.com.ar"
+    },
+    {
+      "nombre": "DELFIN GROUP ARGENTINA S.A",
+      "web": "https://delfingroupco.com"
+    },
+    {
+      "nombre": "DELTA COMPRESION S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "DESARROLLOS PETROLEROS Y GANADEROS S.A - DPG",
+      "web": null
+    },
+    {
+      "nombre": "DLS ARCHER LTD. S.A",
+      "web": "https://dls-archer.com"
+    },
+    {
+      "nombre": "DREICON S.A",
+      "web": null
+    },
+    {
+      "nombre": "DUCSOL INGENIERÍA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "DURALITTE S.A",
+      "web": "https://duralitte.com"
+    },
+    {
+      "nombre": "ECONAT S.A",
+      "web": "https://grupoeconat.com"
+    },
+    {
+      "nombre": "EMERSON ARGENTINA S.A",
+      "web": "https://emerson.com"
+    },
+    {
+      "nombre": "EMPRESA NEUQUINA DE SERVICIOS DE ING. S.E - ENSI",
+      "web": "https://ensi.com.ar"
+    },
+    {
+      "nombre": "ENDRESS HAUSER ARGENTINA S.A.",
+      "web": "https://endress.com"
+    },
+    {
+      "nombre": "ENERFLEX SOLUTIONS ARGENTINA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "ENERGY CONSULTING SERVICES S.A - ECS",
+      "web": null
+    },
+    {
+      "nombre": "EQUINOR ARGENTINA B.V. SUCURSAL ARGENTINA",
+      "web": null
+    },
+    {
+      "nombre": "EXCELERATE ENERGY S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "EXPLOSIVOS TECNOLOGICOS ARGENTINOS S.A. (ETA S.A.)",
+      "web": "https://seguridadargentina.org"
+    },
+    {
+      "nombre": "EXXONMOBIL BUSINESS SUPPORT CENTER ARGENTINA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "FAISAN S.A",
+      "web": "https://faisansa.com.ar"
+    },
+    {
+      "nombre": "FINNING ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "FMF ARGENTINA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "FOGLIA ALFONSO MANUEL",
+      "web": "https://fogliavalvulas.com.ar"
+    },
+    {
+      "nombre": "GASNEA S.A",
+      "web": "https://gasnea.com.ar"
+    },
+    {
+      "nombre": "GASNOR S.A",
+      "web": null
+    },
+    {
+      "nombre": "GASODUCTO CRUZ DEL SUR S.A",
+      "web": "https://gcds.com.uy"
+    },
+    {
+      "nombre": "GASODUCTO DEL PACIFICO ARGENTINA S.A",
+      "web": "https://gaspacifico.com"
+    },
+    {
+      "nombre": "GASREN S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "GAS Y PETROLEO DEL NEUQUEN S.A",
+      "web": null
+    },
+    {
+      "nombre": "GEOPARK ARGENTINA S.A.U",
+      "web": "https://geo-park.com"
+    },
+    {
+      "nombre": "GIE S.A",
+      "web": null
+    },
+    {
+      "nombre": "GPOWER S.A",
+      "web": null
+    },
+    {
+      "nombre": "GRUPO ARGENTINO DE PROVEEDORES PETROLEROS - GAPP",
+      "web": null
+    },
+    {
+      "nombre": "HALLIBURTON ARGENTINA S.R.L",
+      "web": "https://caem.com.ar"
+    },
+    {
+      "nombre": "HARBOUR ENERGY (Ex WINTERSHALL DEA ARGENTINA S.A)",
+      "web": "https://infoenergia.info"
+    },
+    {
+      "nombre": "HATTRICK ENERGY SAS",
+      "web": null
+    },
+    {
+      "nombre": "HELMERICH & PAYNE ARGENTINA DRILLING Co. - H&P",
+      "web": null
+    },
+    {
+      "nombre": "HEXAGON ARG S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "HOERBIGER DE ARGENTINA S.A.",
+      "web": null
+    },
+    {
+      "nombre": "HONEYWELL S.A.I.C",
+      "web": "https://honeywell.com"
+    },
+    {
+      "nombre": "HTM S.A",
+      "web": "https://htmsa.com.ar"
+    },
+    {
+      "nombre": "HYTECH INGENIERIA S.A",
+      "web": null
+    },
+    {
+      "nombre": "IMCO S.A",
+      "web": null
+    },
+    {
+      "nombre": "INDUSTRIAS EPTA S.R.L",
+      "web": "https://epta.com.ar"
+    },
+    {
+      "nombre": "INDUSTRIAS JUAN F. SECCO S.A",
+      "web": null
+    },
+    {
+      "nombre": "INTERNATIONAL HEALTH SERVICES ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "ISI MUSTANG (ARGENTINA) S.A - WOOD",
+      "web": "https://crocs.com.ar"
+    },
+    {
+      "nombre": "JMH S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "JOHN CRANE ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "KPMG",
+      "web": "https://kpmg.com"
+    },
+    {
+      "nombre": "LATITUD 45 PETROLEO Y GAS S.A",
+      "web": "https://gapp-oil.com.ar"
+    },
+    {
+      "nombre": "LITORAL GAS S.A",
+      "web": "https://litoral-gas.com.ar"
+    },
+    {
+      "nombre": "LUFKIN ARGENTINA ACQUISITION COMPANY S.R.L",
+      "web": "https://lufkin-arg.com"
+    },
+    {
+      "nombre": "MARLEW S.A",
+      "web": "https://marlew.com.ar"
+    },
+    {
+      "nombre": "MEDEATEC ARGENTINA S.A.S",
+      "web": "https://medeatec.com"
+    },
+    {
+      "nombre": "MEDITECNA S.R.L",
+      "web": "https://meditecna.com"
+    },
+    {
+      "nombre": "MEIER & FISCHER S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "MEIP INGENIERIA S.R.L",
+      "web": "https://meip.com.ar"
+    },
+    {
+      "nombre": "MERCADO ELECTRONICO DE GAS S.A - MEG S.A",
+      "web": "https://megsa.ar"
+    },
+    {
+      "nombre": "METALURGICA SIAM S.A",
+      "web": "https://gapp.ar"
+    },
+    {
+      "nombre": "METROGAS S.A",
+      "web": "https://metrogas.com.ar"
+    },
+    {
+      "nombre": "MORKEN S.A",
+      "web": "https://morkengroup.com"
+    },
+    {
+      "nombre": "MOTO MECANICA ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "M. ROYO S.A.C.I.I.F. Y F",
+      "web": null
+    },
+    {
+      "nombre": "NABORS INTERNATIONAL ARGENTINA S.R.L",
+      "web": "https://nabors.com"
+    },
+    {
+      "nombre": "NATURGY BAN S.A",
+      "web": "https://naturgyban.com.ar"
+    },
+    {
+      "nombre": "NEW AMERICAN OIL S.A",
+      "web": "https://naocombustibles.com"
+    },
+    {
+      "nombre": "NOETEC S.R.L",
+      "web": "https://noetec.com.ar"
+    },
+    {
+      "nombre": "NRG ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "OLEODUCTOS DEL VALLE S.A - OLDELVAL",
+      "web": "https://oldelval.com"
+    },
+    {
+      "nombre": "OTAMERICA EBYTEM S.A. (OILTANKING)",
+      "web": "https://otamerica.com"
+    },
+    {
+      "nombre": "PAGUSTECH S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "PALMERO SAN LUIS  S.A",
+      "web": "https://palmero.com"
+    },
+    {
+      "nombre": "PAMPA ENERGIA S.A",
+      "web": "https://pampa.com"
+    },
+    {
+      "nombre": "PAMPETROL SAPEM",
+      "web": "https://pampetrol.com"
+    },
+    {
+      "nombre": "PAN AMERICAN ENERGY S.L. , SUCURSAL ARGENTINA",
+      "web": "https://pan-energy.com"
+    },
+    {
+      "nombre": "PATAGONIA RESOURCES S.A",
+      "web": "https://patagoniaresources.com.ar"
+    },
+    {
+      "nombre": "PECOM SERVICIOS ENERGIA S.A",
+      "web": "https://pecomenergia.com.ar"
+    },
+    {
+      "nombre": "PETROLEOS SUDAMERICANOS S.A",
+      "web": "https://petroleossudamericanos.com.ar"
+    },
+    {
+      "nombre": "PETROPLASTIC S.A",
+      "web": null
+    },
+    {
+      "nombre": "PETROQUIMICA COMODORO RIVADAVIA S.A - PCR",
+      "web": "https://fixscr.com"
+    },
+    {
+      "nombre": "PHOENIX GLOBAL RESOURCES S.A",
+      "web": null
+    },
+    {
+      "nombre": "PISTRELLI, HENRY MARTIN Y ASOC. S.A",
+      "web": null
+    },
+    {
+      "nombre": "PLUSPETROL S.A",
+      "web": "https://pluspetrol.net"
+    },
+    {
+      "nombre": "PROILDE S.R.L",
+      "web": "https://proilde.com"
+    },
+    {
+      "nombre": "RAFAEL G. ALBANESI S.A",
+      "web": "https://albanesi.com.ar"
+    },
+    {
+      "nombre": "RAIZEN ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "RECURSOS Y ENERGIA FORMOSA S.A (REFSA)",
+      "web": "https://recursosyenergia.com.ar"
+    },
+    {
+      "nombre": "REFINERIA DEL NORTE S.A - REFINOR",
+      "web": "https://refinor.com"
+    },
+    {
+      "nombre": "REINFORCED PLASTIC S.A - REPSA",
+      "web": null
+    },
+    {
+      "nombre": "ROCH S.A",
+      "web": "https://roch.com.ar"
+    },
+    {
+      "nombre": "ROSENARG S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "SACDE SOCIEDAD ARGENTINA DE CONSTRUCCION Y DESARROLLO ESTRATEGICO S.A",
+      "web": "https://sacde.com.ar"
+    },
+    {
+      "nombre": "SAN ANTONIO INTERNACIONAL S.A",
+      "web": "https://sanantoniointernacional.com"
+    },
+    {
+      "nombre": "SAN JORGE PETROLEUM S.A",
+      "web": null
+    },
+    {
+      "nombre": "SCHLUMBERGER ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "SCHNEIDER ELECTRIC ARGENTINA S.A",
+      "web": "https://se.com"
+    },
+    {
+      "nombre": "SECIN S.A",
+      "web": "https://secin.com.ar"
+    },
+    {
+      "nombre": "SERTECPET S.A",
+      "web": "https://sertecpet.com"
+    },
+    {
+      "nombre": "SERVICIOS ESPECIALES SAN ANTONIO S.A.",
+      "web": null
+    },
+    {
+      "nombre": "SHELL ARGENTINA S.A",
+      "web": "https://shell.com.ar"
+    },
+    {
+      "nombre": "SIDERCA S.A.I.C.",
+      "web": null
+    },
+    {
+      "nombre": "SIEMENS S.A",
+      "web": "https://siemens.com"
+    },
+    {
+      "nombre": "SNF ARGENTINA S.R.L",
+      "web": "https://snf.com"
+    },
+    {
+      "nombre": "SOCOTHERM AMERICAS S.A",
+      "web": "https://guiademantenimiento.com"
+    },
+    {
+      "nombre": "SPARK ENERGY SOLUTIONS S.A",
+      "web": null
+    },
+    {
+      "nombre": "SUDBAU S.A",
+      "web": null
+    },
+    {
+      "nombre": "SUPERIOR ENERGY SERVICES S.A.",
+      "web": null
+    },
+    {
+      "nombre": "TACKER S.R.L - TACKER OIL TOOLS SOLUTIONS",
+      "web": "https://tackertools.com"
+    },
+    {
+      "nombre": "TAVAL S.A",
+      "web": "https://taval.com.ar"
+    },
+    {
+      "nombre": "TCL S.A",
+      "web": "https://novogar.com.ar"
+    },
+    {
+      "nombre": "TECHINT COMPAÑIA TECNICA INTERNACIONAL SACI",
+      "web": null
+    },
+    {
+      "nombre": "TECMES INSTRUMENTOS ESPECIALES S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "TECNICAS REUNIDAS S.A.",
+      "web": "https://tecnicasreunidas.es"
+    },
+    {
+      "nombre": "TECPETROL S.A",
+      "web": "https://tecpetrol.com"
+    },
+    {
+      "nombre": "TEX ARGENTINA S.R.L",
+      "web": null
+    },
+    {
+      "nombre": "TEXAS CONTROLS INDUSTRIAL S.A.S",
+      "web": null
+    },
+    {
+      "nombre": "TGS AP INVESTMENTS AS SUCURSAL ARGENTINA",
+      "web": null
+    },
+    {
+      "nombre": "TOPSOE AMERICA LATINA S.A.",
+      "web": "https://topsoe.com"
+    },
+    {
+      "nombre": "TOTAL AUSTRAL S.A",
+      "web": "https://totalenergies.com"
+    },
+    {
+      "nombre": "TRADICOM S.A",
+      "web": "https://tradicom.com.ar"
+    },
+    {
+      "nombre": "TRANE DE ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "TRANSPORTADORA DE GAS DEL NORTE S.A - TGN",
+      "web": "https://tgn.com.ar"
+    },
+    {
+      "nombre": "TRANSPORTADORA DE GAS DEL SUR S.A - TGS",
+      "web": null
+    },
+    {
+      "nombre": "TRIWATT S.A",
+      "web": "https://triwattsolutions.com"
+    },
+    {
+      "nombre": "TUBESTEEL ARGENTINA S.A",
+      "web": "https://tubesteel.com.ar"
+    },
+    {
+      "nombre": "TUBOS ARGENTINOS S.A",
+      "web": "https://tubosarg.com.ar"
+    },
+    {
+      "nombre": "TUBOSCOPE VETCO DE ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "TULLOW ARGENTINA LIMITED SUCURSAL ARGENTINA",
+      "web": null
+    },
+    {
+      "nombre": "TURBIGAS S.A",
+      "web": "https://turbigas.com.ar"
+    },
+    {
+      "nombre": "VALMEC S.A",
+      "web": "https://valmec.com.ar"
+    },
+    {
+      "nombre": "VALVTRONIC S.A",
+      "web": "https://valvtronic.com"
+    },
+    {
+      "nombre": "VALVULAS WORCESTER DE ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "VICTORIO PODESTA Y CÍA S.A",
+      "web": null
+    },
+    {
+      "nombre": "VISTA ENERGY ARGENTINA S.A.U",
+      "web": "https://vistaenergy.com"
+    },
+    {
+      "nombre": "VITOL ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "VOITH TURBO S.A",
+      "web": "https://voith.com"
+    },
+    {
+      "nombre": "WEATHERFORD INTERNATIONAL DE ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "WELLBORE PETROL SERVICES S.R.L",
+      "web": "https://wpssrl.ar"
+    },
+    {
+      "nombre": "WELLTEC OLFIELD SERVICES ARGENTINA S.A",
+      "web": null
+    },
+    {
+      "nombre": "WENLEN S.A",
+      "web": "https://wenlen.com.ar"
+    },
+    {
+      "nombre": "WORLEY ARGENTINA S.A",
+      "web": "https://worley.com"
+    },
+    {
+      "nombre": "YPF S.A",
+      "web": "https://ypf.com"
+    }
+  ]
+}

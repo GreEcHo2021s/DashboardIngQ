@@ -16,6 +16,7 @@ sólo esa de nuevo sin re-hacer el resto. Ese es el diseño "bien dividido".
 Scrapers (corren aparte, escriben en fuentes/):
   python extractores/scraper_gapp.py --detalle --check
   python extractores/scraper_caem.py --check
+  python extractores/scraper_iapg.py --check
 """
 import argparse, os, subprocess, sys
 

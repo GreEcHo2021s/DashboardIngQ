@@ -10,6 +10,7 @@ Después corren los enriquecedores y al final transformar/staging_io exporta los
   python ingesta.py seed-quimica           # carga los 10 CSV de ejemplo como base
   python ingesta.py gapp                    # ../fuentes/gapp_asociados.json -> empresas
   python ingesta.py caem                    # ../fuentes/caem_asociados*.json -> empresas
+  python ingesta.py iapg                    # ../fuentes/iapg_asociados.json -> empresas
 """
 import argparse, json, os, re, sqlite3, sys, unicodedata
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "enriquecimiento"))
@@ -35,8 +36,8 @@ def upsert_empresa(c, nombre, web=None):
         if len(nombre) > len(row["nombre"]):
             c.execute("UPDATE empresas SET nombre=? WHERE id=?", (nombre, eid))
     else:
-        c.execute("""INSERT INTO empresas(nombre,clave,created_at,updated_at)
-                     VALUES(?,?,?,?)""", (nombre, k, TS, TS)); eid = c.lastrowid
+        cur = c.execute("""INSERT INTO empresas(nombre,clave,created_at,updated_at)
+                          VALUES(?,?,?,?)""", (nombre, k, TS, TS)); eid = cur.lastrowid
     if web:
         d = c.execute("SELECT id,pagina_web FROM descripciones WHERE id_empresas=?", (eid,)).fetchone()
         if d and not d["pagina_web"]:
@@ -70,7 +71,7 @@ def ingest_json(db, ruta, web_key="web"):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["seed-quimica", "gapp", "caem"])
+    ap.add_argument("cmd", choices=["seed-quimica", "gapp", "caem", "iapg"])
     ap.add_argument("--db", default=DB_DEFAULT)
     a = ap.parse_args()
     F = os.path.join(HERE, "..", "fuentes")
@@ -80,5 +81,6 @@ def main():
         ruta = os.path.join(F, "caem_asociados.json")
         if not os.path.exists(ruta): ruta = os.path.join(F, "caem_asociados_sample.json")
         ingest_json(a.db, ruta)
+    elif a.cmd == "iapg": ingest_json(a.db, os.path.join(F, "iapg_asociados.json"))
 
 if __name__ == "__main__": main()
