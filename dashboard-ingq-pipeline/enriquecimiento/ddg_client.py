@@ -42,10 +42,11 @@ def buscar(query, max_results=8, region="ar-es", usar_cache=True):
 def ai_json(prompt, modelo="gpt-4o-mini", timeout=30, usar_cache=True):
     """Pide al LLM gratis de duck.ai un JSON. Devuelve dict o None si falla."""
     c = _load(); k = _key("ai", modelo, prompt)
-    if usar_cache and k in c:
+    if usar_cache and k in c and c[k] is not None:
         return c[k]
     out = _ai_call(prompt, modelo, timeout)
-    c[k] = out; _save()
+    if out is not None:          # no cachear fallos para poder reintentar
+        c[k] = out; _save()
     return out
 
 def _ai_call(prompt, modelo, timeout):
